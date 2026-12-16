@@ -150,7 +150,7 @@ It started as a companion for one pair of headphones (the Sennheiser HD 4.50 BTN
 
 [Repository](https://github.com/Sutikshan-Mishra/PhonePad) · [Latest release: v1.1](https://github.com/Sutikshan-Mishra/PhonePad/releases/tag/v1.1) · GPL-3.0 licensed
 
-PhonePad makes your phone show up as an Xbox 360 style controller, so you can play PSP games in PPSSPP on an Android TV. Only the phone needs the app. The TV just sees a normal Bluetooth gamepad.
+PhonePad makes your phone show up as an Xbox 360 style controller. Pair it with a TV, PC, tablet or another phone and play anything that supports gamepads. Only the phone needs the app. The other device just sees a normal Bluetooth gamepad.
 
 <div align="center">
   <a href="https://github.com/Sutikshan-Mishra/PhonePad">
@@ -160,10 +160,10 @@ PhonePad makes your phone show up as an Xbox 360 style controller, so you can pl
 
 **What it does**
 
-- **Real Bluetooth gamepad.** Registers as a Bluetooth HID Device, so it works with anything that accepts a gamepad, not just PPSSPP.
+- **Real Bluetooth gamepad.** Registers as a Bluetooth HID Device, so it pairs with anything that accepts a gamepad.
 - **Full layout.** A/B/X/Y, D-pad, LB/RB, LT/RT, Start, Back and Guide, plus two analog sticks.
 - **Multi-touch.** Hold several buttons and move a stick at the same time.
-- **Simple pairing.** Make the phone visible, pair it from the TV, then tap the TV in the paired list.
+- **Simple pairing.** Make the phone visible, pair it from the other device, then tap that device in the paired list.
 - **Private by design.** No account, no analytics, no network access.
 
 **Stack:** Kotlin · Jetpack Compose · Bluetooth HID Device · Gradle · GitHub Actions
